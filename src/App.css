@@ -8,7 +8,7 @@ nav {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background-color: #8B0000;
+  background-color: #87206ff0;
   padding: 15px 40px;
   position: fixed;
   top: 0;
@@ -41,7 +41,7 @@ nav ul li:hover {
   padding-top: 70px;
 }
 .hero {
-  height: 90vh;
+  height: 100vh;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -52,8 +52,8 @@ nav ul li:hover {
 }
 
 .hero-content {
-  background-color: rgba(0, 0, 0, 0.5);
-  padding:180px 400px ;
+  background-color: rgba(112, 111, 111, 0.5);
+  padding:200px 400px ;
   border-radius: 10px;
 }
 
@@ -64,7 +64,7 @@ nav ul li:hover {
 }
 
 .hero-content button {
-  background-color: #8B0000;
+  background-color: #9c24b1;
   color: white;
   padding: 10px 20px;
   border: none;
@@ -79,13 +79,13 @@ nav ul li:hover {
 }
 
 .about {
-  background-color: #F5F0E8;
+  background-color: #e057c395;
   padding: 80px 40px;
   text-align: center;
 }
 
 .about h2 {
-  color: #8B0000;
+  color: #080b0b;
   font-size: 36px;
   margin-bottom: 20px;
 }
@@ -99,13 +99,32 @@ nav ul li:hover {
 }
 
 .menu {
-  background-color: #2C1A0E;
-  padding: 80px 40px;
-  text-align: center;
+   background-image: url('./assets/images/image copy.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+}
+
+.menu:before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+.menu h2,
+.menu .menu-grid,
+.menu .last-added {
+  position: relative;
+  z-index: 1;
 }
 
 .menu h2 {
-  color: #F5C518;
+  color: #110e01;
   font-size: 36px;
   margin-bottom: 40px;
 }
@@ -118,14 +137,14 @@ nav ul li:hover {
 }
 
 .menu-card {
-  background-color: #3E2410;
+  background-color: #af55908e;
   padding: 30px;
   border-radius: 10px;
   width: 250px;
 }
 
 .menu-card h3 {
-  color: #F5C518;
+  color: #0c0a01;
   margin-bottom: 10px;
   font-size: 20px;
 }
@@ -137,13 +156,13 @@ nav ul li:hover {
 }
 
 .menu-card span {
-  color: #F5C518;
+  color: #510443;
   font-size: 18px;
   font-weight: bold;
 }
 
 .footer {
-  background-color: #8B0000;
+  background-color: #e771df;
   padding: 50px 40px;
   text-align: center;
 }
@@ -189,7 +208,7 @@ nav ul li a:hover {
 
 .menu-card button {
   margin-top: 15px;
-  background-color: #8B0000;
+  background-color: #cb34d6;
   color: white;
   padding: 10px 20px;
   border: none;
@@ -199,8 +218,8 @@ nav ul li a:hover {
 }
 
 .menu-card button:hover {
-  background-color: #F5C518;
-  color: #2C1A0E;
+  background-color: #5c36c6;
+  color: #b32aac;
 }
 .cart {
   color: #F5C518;
@@ -235,7 +254,7 @@ nav ul li a:hover {
 }
 
 .order-form h2 {
-  color: #8B0000;
+  color: #130000;
   font-size: 36px;
   margin-bottom: 30px;
 }
@@ -250,14 +269,14 @@ nav ul li a:hover {
 .order-form input {
   width: 400px;
   padding: 12px;
-  border: 2px solid #8B0000;
+  border: 2px solid #150101;
   border-radius: 5px;
   font-size: 16px;
   background-color: white;
 }
 
 .order-form button {
-  background-color: #8B0000;
+  background-color: #940f80;
   color: white;
   padding: 12px 40px;
   border: none;
@@ -267,7 +286,7 @@ nav ul li a:hover {
 }
 
 .order-form button:hover {
-  background-color: #F5C518;
+  background-color: #1435d6;
   color: #2C1A0E;
 }
 

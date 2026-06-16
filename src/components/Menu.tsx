@@ -26,7 +26,6 @@ const menuItems: MenuItem[] = [
 
 // 04 - Functional Component
 function Menu({ count, setCount }: MenuProps) {
-
   // 06 - useState
   const [lastAdded, setLastAdded] = useState<string | null>(null);
 
@@ -38,7 +37,6 @@ function Menu({ count, setCount }: MenuProps) {
   // 01 - Arrow function
   const handleAdd = (item: MenuItem) => {
     setCount(count + 1);
-    // 01 - Spread operator
     setLastAdded(item.name);
   };
 
@@ -50,7 +48,6 @@ function Menu({ count, setCount }: MenuProps) {
   return (
     <div id="menu" className="menu">
       <h2>Our Menu</h2>
-      {/* 04 - Optional chaining */}
       {lastAdded && <p className="last-added">Last added: {lastAdded}</p>}
       <div className="menu-grid">
         {menuItems.map((item) => (
